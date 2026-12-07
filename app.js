@@ -46,8 +46,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const dontShowCb = document.getElementById('dont-show-again-cb');
   const startAppBtn = document.getElementById('start-app-btn');
 
-  // 経脈の標準表示順序（指定順：督脈 → 任脈 → 肺経 → 大腸経 → 胃経 → 脾経 → 心経 → 小腸経 → 膀胱経 → 腎経 → 心包経 → 三焦経）
-  const MERIDIAN_ORDER = ['GV', 'CV', 'LU', 'LI', 'ST', 'SP', 'HT', 'SI', 'BL', 'KI', 'PC', 'TE'];
+  // 経脈の標準表示順序（指定順：督脈 → 任脈 → 肺経 → 大腸経 → 胃経 → 脾経 → 心経 → 小腸経 → 膀胱経 → 腎経 → 心包経 → 三焦経 → 胆経）
+  const MERIDIAN_ORDER = ['GV', 'CV', 'LU', 'LI', 'ST', 'SP', 'HT', 'SI', 'BL', 'KI', 'PC', 'TE', 'GB'];
 
   // MERIDIANS配列自体を指定の順序に整列
   MERIDIANS.sort((a, b) => {

@@ -2570,6 +2570,222 @@ const MERIDIANS = [
         guyu: ""
       }
     ]
+  },
+  {
+    id: "GB",
+    name: "足の少陽胆経",
+    shortName: "GB",
+    totalCount: 44,
+    points: [
+      {
+        code: "GB1",
+        name: "瞳子髎",
+        yomi: "どうしりょう",
+        locationRaw: "頭部、(外眼角)の外方(5)分、陥凹部。",
+        kaname5: "",
+        guyu: ""
+      },
+      {
+        code: "GB2",
+        name: "聴会",
+        yomi: "ちょうえ",
+        locationRaw: "顔面部、(珠間切痕)と(下顎骨関節突起)の間、陥凹部。",
+        kaname5: "",
+        guyu: ""
+      },
+      {
+        code: "GB3",
+        name: "上関",
+        yomi: "じょうかん",
+        locationRaw: "頭部、(頬骨弓)[中央]の[上際]陥凹部。",
+        kaname5: "",
+        guyu: ""
+      },
+      {
+        code: "GB4",
+        name: "頷厭",
+        yomi: "がんえん",
+        locationRaw: "頭部、(頭維)と(曲鬢)を結ぶ曲線上、頭維から(4分の1)。",
+        kaname5: "",
+        guyu: ""
+      },
+      {
+        code: "GB5",
+        name: "懸顱",
+        yomi: "けんろ",
+        locationRaw: "頭部、(頭維)と(曲鬢)を結ぶ曲線上の(中点)。",
+        kaname5: "",
+        guyu: ""
+      },
+      {
+        code: "GB6",
+        name: "懸釐",
+        yomi: "けんり",
+        locationRaw: "頭部、(頭維)と(曲鬢)を結ぶ曲線上、頭維から(4分の3)。",
+        kaname5: "",
+        guyu: ""
+      },
+      {
+        code: "GB7",
+        name: "曲鬢",
+        yomi: "きょくびん",
+        locationRaw: "頭部、(もみあげ)[後]縁の垂線と(耳尖)の水平線の[交]点。",
+        kaname5: "",
+        guyu: ""
+      },
+      {
+        code: "GB8",
+        name: "率谷",
+        yomi: "そっこく",
+        locationRaw: "頭部、(耳尖)の直上、髪際の上方(1寸5分)。",
+        kaname5: "",
+        guyu: ""
+      },
+      {
+        code: "GB9",
+        name: "天衝",
+        yomi: "てんしょう",
+        locationRaw: "頭部、(耳介の付け根)の[後]縁の直上、髪際の上方(2寸)。",
+        kaname5: "",
+        guyu: ""
+      },
+      {
+        code: "GB10",
+        name: "浮白",
+        yomi: "ふはく",
+        locationRaw: "頭部、(乳様突起)の[後上]方、(天衝)と(完骨)を結ぶ「耳の輪郭に沿った」曲線上、天衝から(3分の1)。",
+        kaname5: "",
+        guyu: ""
+      },
+      {
+        code: "GB11",
+        name: "頭竅陰",
+        yomi: "あたまきょういん",
+        locationRaw: "頭部、(乳様突起)の[後上]方、(天衝)と(完骨)を結ぶ「耳の輪郭に沿った」曲線上、天衝から(3分の2)。",
+        kaname5: "",
+        guyu: ""
+      },
+      {
+        code: "GB12",
+        name: "完骨",
+        yomi: "かんこつ",
+        locationRaw: "前頸部、(乳様突起)の[後下]方、陥凹部。",
+        kaname5: "",
+        guyu: ""
+      },
+      {
+        code: "GB13",
+        name: "本神",
+        yomi: "ほんじん",
+        locationRaw: "頭部、[前髪際]の後方(5)分、前正中線の外方(3)寸。",
+        kaname5: "",
+        guyu: ""
+      },
+      {
+        code: "GB14",
+        name: "陽白",
+        yomi: "ようはく",
+        locationRaw: "頭部、(眉)の上方(1)寸、(瞳孔線上)。",
+        kaname5: "",
+        guyu: ""
+      },
+      {
+        code: "GB15",
+        name: "頭臨泣",
+        yomi: "あたまりんきゅう",
+        locationRaw: "頭部、[前髪際]から入ること(5)分、(瞳孔線上)。",
+        kaname5: "",
+        guyu: ""
+      },
+      {
+        code: "GB16",
+        name: "目窓",
+        yomi: "もくそう",
+        locationRaw: "頭部、[前髪際]から入ること(1寸5分)、(瞳孔線上)。",
+        kaname5: "",
+        guyu: ""
+      },
+      {
+        code: "GB17",
+        name: "正営",
+        yomi: "しょうえい",
+        locationRaw: "頭部、[前髪際]から入ること(2寸5分)。(瞳孔線上)。",
+        kaname5: "",
+        guyu: ""
+      },
+      {
+        code: "GB18",
+        name: "承霊",
+        yomi: "しょうれい",
+        locationRaw: "頭部、[前髪際]から入ること(4)寸、(瞳孔線上)。",
+        kaname5: "",
+        guyu: ""
+      },
+      {
+        code: "GB19",
+        name: "脳空",
+        yomi: "のうくう",
+        locationRaw: "頭部、(外後頭隆起上縁)と同じ高さ、(風池)の直上。",
+        kaname5: "",
+        guyu: ""
+      },
+      {
+        code: "GB20",
+        name: "風池",
+        yomi: "ふうち",
+        locationRaw: "前頸部、(後頭骨)の[下]方、(胸鎖乳突筋)と(僧帽筋)の[起始部]の間、陥凹部。",
+        kaname5: "",
+        guyu: ""
+      },
+      {
+        code: "GB21",
+        name: "肩井",
+        yomi: "けんせい",
+        locationRaw: "後頸部、(第7頸椎棘突起)と(肩峰外縁)を結ぶ線上の[中]点。",
+        kaname5: "",
+        guyu: ""
+      },
+      {
+        code: "GB22",
+        name: "淵腋",
+        yomi: "えんえき",
+        locationRaw: "側胸部、第(4)肋間、(中腋窩線上)。",
+        kaname5: "",
+        guyu: ""
+      },
+      {
+        code: "GB23",
+        name: "輒筋",
+        yomi: "ちょうきん",
+        locationRaw: "側胸部、第(4)肋間、[中腋窩線]の前方(1)寸。",
+        kaname5: "",
+        guyu: ""
+      },
+      {
+        code: "GB24",
+        name: "日月",
+        yomi: "じつげつ",
+        locationRaw: "前胸部、第(7)肋間、前正中線の外方(4)寸。",
+        kaname5: "",
+        guyu: ""
+      },
+      {
+        code: "GB25",
+        name: "京門",
+        yomi: "けいもん",
+        locationRaw: "側腹部、(第12肋骨端下縁)。",
+        kaname5: "",
+        guyu: ""
+      },
+      {
+        code: "GB26",
+        name: "帯脈",
+        yomi: "たいみゃく",
+        locationRaw: "側腹部、(第11肋骨端下方)、(臍中央)と同じ高さ。",
+        kaname5: "",
+        guyu: ""
+      }
+    ]
   }
 ];
 
